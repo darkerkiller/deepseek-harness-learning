@@ -1,6 +1,9 @@
 - insert:
     - id: hello
       name: 'file:///D:/Harness/deepseek-harness/scratch-plugin/src/my-plugin.ts'
-      config:
-        greeting: 'Hi there'
-        maxRetries: 5
+
+    - id: my-cap-local
+      name: 'file:///D:/Harness/deepseek-harness/scratch-plugin/src/my-cap-local.ts'
+
+    - id: tool-my-cap
+      name: 'file:///D:/Harness/deepseek-harness/scratch-plugin/src/tool-my-cap.ts'
