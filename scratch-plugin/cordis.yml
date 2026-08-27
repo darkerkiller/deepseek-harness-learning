@@ -7,3 +7,10 @@
 
     - id: tool-my-cap
       name: 'file:///D:/Harness/deepseek-harness/scratch-plugin/src/tool-my-cap.ts'
+
+    - id: my-llm
+      name: 'file:///D:/Harness/deepseek-harness/scratch-plugin/src/my-llm-adapter.ts'
+      config:
+        apiKey: 'demo-key'
+        providers:
+          - my-provider
