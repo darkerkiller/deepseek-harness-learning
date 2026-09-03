@@ -1,2 +1,1 @@
-- name: './greeter.ts'
-- name: './consumer.ts'
+- name: './waterfall-demo.ts'
